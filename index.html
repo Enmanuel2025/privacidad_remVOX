@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidad - RemVox Click-to-Dial Dual</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+    line-height: 1.6;
+    color: #1a1a1a;
+  }
+  h1 { font-size: 1.8em; border-bottom: 2px solid #1a73e8; padding-bottom: 10px; }
+  h2 { font-size: 1.3em; color: #1a73e8; margin-top: 30px; }
+  ul { padding-left: 20px; }
+  code { background: #f1f3f4; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<h1>Política de Privacidad – RemVox Click-to-Dial Dual</h1>
+<p><strong>Última actualización:</strong> 30 de junio de 2026</p>
+<p>Esta política de privacidad describe cómo la extensión de Chrome <strong>RemVox Click-to-Dial Dual</strong> ("la extensión") trata la información del usuario.</p>
+<h2>1. Finalidad de la extensión</h2>
+<p>La extensión detecta números de teléfono en el contenido de las páginas web visitadas por el usuario y permite iniciar llamadas con un solo clic, ya sea a través de <strong>RemVox Softphone</strong> (aplicación de escritorio desarrollada por el mismo equipo, conectada a una central telefónica privada mediante protocolo SIP) o de un <strong>celular Samsung conectado por USB</strong>.</p>
+<h2>2. Datos que procesa la extensión</h2>
+<ul>
+<li>
+<p><strong>Contenido del sitio web:</strong> la extensión analiza el texto visible de las páginas web que el usuario visita, únicamente con el fin de detectar patrones de números de teléfono y convertirlos en elementos interactivos (clicables). Este análisis se realiza completamente en el navegador del usuario y el contenido de la página <strong>no se envía, transmite ni almacena</strong> en ningún servidor externo.</p>
+</li>
+<li>
+<p><strong>Información de autenticación (token API local):</strong> la extensión permite configurar un token de autenticación que se utiliza exclusivamente para autenticar las solicitudes realizadas hacia la aplicación local RemVox Softphone (servidor HTTP en <code>127.0.0.1</code> / <code>localhost</code>, puertos 8765 y 8777, ambos ejecutándose en el propio equipo del usuario). Este token se almacena localmente mediante <code>chrome.storage.local</code> y <strong>no se transmite a ningún servidor de terceros ni a Internet</strong>; únicamente se envía como encabezado de autorización en las solicitudes locales hacia RemVox Softphone.</p>
+</li>
+<li>
+<p><strong>Preferencias de configuración:</strong> la extensión guarda localmente, mediante <code>chrome.storage.local</code>, las preferencias del usuario, tales como el método de llamada predeterminado (softphone o celular USB), las direcciones de la API local y otras opciones de configuración. Esta información permanece almacenada únicamente en el navegador del usuario.</p>
+</li>
+</ul>
+<h2>3. Datos que NO recopila la extensión</h2>
+<p>La extensión <strong>no recopila, no almacena ni transmite</strong> a servidores externos o de terceros: nombre, dirección de correo electrónico, datos financieros, información sanitaria, ubicación geográfica, historial de navegación, ni ningún tipo de actividad del usuario (clics, pulsaciones de teclado, movimientos del mouse, etc.).</p>
+<h2>4. Comunicación de red</h2>
+<p>Las únicas comunicaciones de red que realiza la extensión son solicitudes HTTP locales dirigidas a:</p>
+<ul>
+<li><code>http://127.0.0.1:8765</code> y <code>http://localhost:8765</code> (API local de RemVox Softphone)</li>
+<li><code>http://127.0.0.1:8777</code> y <code>http://localhost:8777</code> (API local para conexión con celular Samsung vía USB)</li>
+</ul>
+<p>Estas direcciones corresponden a aplicaciones que se ejecutan en el mismo equipo del usuario. La extensión no realiza solicitudes hacia ningún servidor remoto, en internet, ni de terceros.</p>
+<h2>5. Código remoto</h2>
+<p>La extensión no carga ni ejecuta código JavaScript desde fuentes externas. Todo el código se encuentra empaquetado dentro de la propia extensión.</p>
+<h2>6. Compartición de datos con terceros</h2>
+<p>La extensión <strong>no vende, no transfiere ni comparte</strong> ningún dato del usuario con terceros.</p>
+<h2>7. Cambios a esta política</h2>
+<p>Esta política puede actualizarse en caso de cambios en la funcionalidad de la extensión. Cualquier cambio será reflejado en esta misma página con la fecha de la última actualización.</p>
+<h2>8. Contacto</h2>
+<p>Para consultas sobre esta política de privacidad, puedes escribir a: <strong>soporte1.ediscem@gmail.com</strong></p>
+</body>
+</html>
